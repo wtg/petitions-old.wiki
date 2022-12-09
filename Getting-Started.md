@@ -34,7 +34,7 @@ Here’s the general workflow:
 7. 
 
 
-##  From the Main Fork
+##  From the Main Fork (https://github.com/ritstudentgovernment/petitions)
 ### (Local Development)
 Install [Meteor](https://www.meteor.com/).
 Copy settings.json.sample to settings.json and edit appropriately. All properties defined in settings.json.sample are required.
