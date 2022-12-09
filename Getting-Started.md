@@ -30,7 +30,7 @@ Here’s the general workflow:
 3. Make your changes
 4. `git add .`
 5. `git commit -m "[Your commit message here]"`
-6. `git push origin master ` **OR ** 
+6. `git push origin master ` **OR** 
 7. `git push production master`    
 
 
