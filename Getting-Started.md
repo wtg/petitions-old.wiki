@@ -25,12 +25,12 @@ Example: `ssh -p 2222 jacobg3@srv1.webtech.union.rpi.edu`
 
 Make sure to run git pull before making code changes. That command ensures that you’re working with the latest version of the code from GitHub.
 Here’s the general workflow:
-1. `git fetch `
+1. `git fetch`
 2. `git pull`
 3. Make your changes
 4. `git add .`
 5. `git commit -m "[Your commit message here]"`
-6. `git push origin master ` **OR** 
+6. `git push origin master` **OR** 
 7. `git push production master`    
 
 
