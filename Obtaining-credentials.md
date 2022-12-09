@@ -1,1 +1,1 @@
-![ssh-keygen](https://ibb.co/ysrbPKz)
+![SSH Keygen](https://github.com/OmriMaorRPI/petitions/blob/master/Wiki%20Images/ssh%20key.png?raw=true)
